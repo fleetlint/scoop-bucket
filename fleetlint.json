@@ -1,19 +1,19 @@
 {
-    "version": "0.12.0",
+    "version": "0.13.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/fleetlint/fleetlint/releases/download/v0.12.0/fleetlint_0.12.0_windows_amd64.zip",
+            "url": "https://github.com/fleetlint/fleetlint/releases/download/v0.13.0/fleetlint_0.13.0_windows_amd64.zip",
             "bin": [
                 "fleetlint.exe"
             ],
-            "hash": "93d623d048b9ce4be417216c210a01cb5dce22e5b5bd5705d811a98110eea624"
+            "hash": "6df4eb8498741c118b750829cf925e5877accd08e1fd4532c819588ec48717c9"
         },
         "arm64": {
-            "url": "https://github.com/fleetlint/fleetlint/releases/download/v0.12.0/fleetlint_0.12.0_windows_arm64.zip",
+            "url": "https://github.com/fleetlint/fleetlint/releases/download/v0.13.0/fleetlint_0.13.0_windows_arm64.zip",
             "bin": [
                 "fleetlint.exe"
             ],
-            "hash": "44972de7841898e60a795d410011ae88be3f973aa5c9788d3ef055b5cd893f34"
+            "hash": "5c01906cb1e2f3e2c22fcdd2bbe5cb958343ad27ab20b7406d34f9029a351bdc"
         }
     },
     "homepage": "https://fleetlint.org",
